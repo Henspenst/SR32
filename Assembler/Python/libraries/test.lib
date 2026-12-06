@@ -1,0 +1,10 @@
+function testFunction:
+    sub r1 r2 r3    # Hello there
+    add r4 r5 r6
+    call testFunction2
+return
+
+function testFunction2:
+    and r1 r2 r3
+    or r4 r5 r6
+return

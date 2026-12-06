@@ -20,3 +20,4 @@ __pycache__/
 # Assembler output
 *.bin
 *.bin.bak
+*.lib
